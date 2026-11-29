@@ -122,7 +122,7 @@ The full catalog, with live apps and websites, is on [synctune.it/projects](http
 <details>
 <summary><b>🎮 Games & misc</b></summary>
 
-- 🎮 **[2DnD](https://github.com/mbianchidev/2dnd)** - A 2D game based on D&D, duh
+- 🎮 **[2DnD](https://github.com/synctune-gaming/2dnd)** - A 2D game based on D&D, duh
 - 📜 **[Dungeons n Scrolls](https://github.com/synctune-gaming/dungeons-n-scrolls)** - A pixel-art roguelike where scrolling gets you rewards, or death
 - ⛏️ **Eidar the Miner** - Remember Dave the Diver? This is his cousin. A fantasy mining game for desktop
 - 🕹️ **[Blockster 2D](https://github.com/mbianchigaming/blockster-2d)** - A 2D game developed during the Global Game Jam hackathon in Milan, fun to play, might de-archive it in the future but unlikely. Archived.
