@@ -132,11 +132,11 @@ The full catalog, with live apps and websites, is on [synctune.it/projects](http
 
 <div align="center">
 
-### Brands & websites
+### Projects
 
 </div>
 
-| Synctune | Website | GitHub |
+| Synctune brands | Website | GitHub org |
 |---|---|---|
 | 🏢 Synctune | [synctune.it](https://synctune.it) | [synctune-io](https://github.com/synctune-io) |
 | 🎵 Music | [music.synctune.it](https://music.synctune.it) · [b143ck](https://b143ck.synctune.it) | [synctune-music](https://github.com/synctune-music) |
@@ -147,7 +147,7 @@ The full catalog, with live apps and websites, is on [synctune.it/projects](http
 | 💰 Finance | [finance.synctune.it](https://finance.synctune.it) · [Fiscal Fox](https://fiscal-fox.synctune.it) | [synctune-finance](https://github.com/synctune-finance) |
 | 🌻 Open Sales Engineering | [open-sales-engineering.synctune.it](https://open-sales-engineering.synctune.it) | [open-sales-engineering](https://github.com/open-sales-engineering) |
 
-| Standalone projects | Website | GitHub |
+| Partner brands | Website | GitHub org |
 |---|---|---|
 | 🦇 Moguri | [moguri.synctune.it](https://moguri.synctune.it) | [moguri-dev](https://github.com/moguri-dev) |
 | 📖 Denote | [denote.synctune.it](https://denote.synctune.it) | [denote-io](https://github.com/denote-io) |
