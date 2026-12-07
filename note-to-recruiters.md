@@ -1,7 +1,5 @@
 # Note to recruiters & companies
 
----
-
 ## Who Am I?
 
 I am a **Staff Software Engineer** but also:
@@ -176,8 +174,6 @@ If you have a fair career development and growth plan in place (with periodic sa
 p.s. a 1% or worse 0.35% yearly increase when your company makes billions (or millions) is so disrespectful. At least match the inflation in my country? Typically 2-3%. C'MON DUDE.
 Dude is Microsoft lol
 
----
-
-## Thanks for Reading!
+## Thanks for reading!
 
 Cookies and a big high five for reading this far 🍪🍪🍪
