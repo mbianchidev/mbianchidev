@@ -1,91 +1,74 @@
-# 🤝 User Manual: How to Work With Me
+# 🤝 User Manual: how to work with Matteo
 
-> *Also valid for OSS contributors*
-
----
-
-## 👋 Introduction
+> *Also valid for OSS contributors!*
 
 Heya there future (or current) colleague!
 
 **Pronouns**: Please use he/him or they/them when referring to me, thanks!
 
-### Setting Expectations
+### Setting expectations
 
-I have good intentions most of the time, but not all the times: I can definitely be pissed off.
+I have good intentions most of the time, but not all the times: I can definitely be pissed off, might be for something unrelated to work or related to work, it depends. I do my best not to let situations get the best of me, but it can happen, I'm a human being.
 
-Being a non-native English speaker I might still come across as dry or even rude, when I am actually in my usual state of grumpiness.
+Being a non-native English speaker I might come across as dry, when I am actually in my usual state of half-grumpiness.
 
-> **You must know** I am so sorry if something I said ended up hurting your feelings and please let me know if I do, I am always on my way to improve.
+> **You must know** I am so sorry if something I said ended up hurting your feelings and please let me know if I do, I am always on my way to improve 🫡
 
 ---
 
-## 🧑 About Me
+## About me
 
-### Personality
+- Friendly & Helpful - I love to help people and always strive to do so. Sometimes at my expense, too.
+- Introverted - I might not be the most talkative person in the room nor I am energized by people, au contraire. Social moments drain my battery (but I still enjoy them!).
+- Curious - I usually have a lot of questions and I'm not afraid to ask them (even if they might sound quite stupid).
+- Passionate Teacher - Very passionate about my job and I love to share knowledge with others as well as learning from them. Stop me if you think I'm overexplaining or underexplaining, thanks!
 
-<table>
-<tr>
-<td>🤗</td>
-<td><b>Friendly & Helpful</b> - I love to help people and always strive to do so. Sometimes at my expense, too.</td>
-</tr>
-<tr>
-<td>🔋</td>
-<td><b>Introverted</b> - I might not be the most talkative person in the room nor I am energized by people, au contraire. Social moments drain my battery (but I still enjoy them!).</td>
-</tr>
-<tr>
-<td>❓</td>
-<td><b>Curious</b> - I usually have a lot of questions and I'm not afraid to ask them (even if they might sound quite stupid).</td>
-</tr>
-<tr>
-<td>🎓</td>
-<td><b>Passionate Teacher</b> - Very passionate about my job and I love to share my knowledge with others as well as learning from others.</td>
-</tr>
-</table>
-
-### Common Topics
 Want to find some common topics to talk about? Check out my special interests: [here](extra.md)
 
-### Values I Care About
+### Values
 
-- 🌱 **Climate Change** - I care about it and I'm trying to do my part to help the planet
-- 🏳️‍🌈 **LGBTQ+ Ally** - I'm an ally and I'm trying to educate myself more on the topic
+I care about:
+
+- 🌱 **Climate Change** - I care about it and I'm trying to do my part to help the planet.
+- 🏳️‍🌈 **LGBTQ+** - I'm queer, ask me about it!
 - ✊ **Social Issues** - I care deeply about social issues and human rights but I am not vocal about it on the job or in professional settings, mostly to avoid retaliation (we live in a sick society)
 
 > **Important**: I don't want to talk politics or religion at work. I also do not want to know what you might think about those topics, it could hurt our professional relationship so please keep those thoughts for yourself.
 
 ---
 
-## 🔊 Screaming
+## (no) screaming
 
 I can't stand people (regardless of their role in the company) screaming at other people. We are human beings, not machines. We have feelings and emotions.
 
-I will **never** scream at you or anybody, so I expect the same from you if we are in the same team, even if you are my manager or in my chain (_we only have those to lose, bro_)
+I will **never** scream at you or anybody fwiw, so I expect the same from you if we are in the same team, even if you are my manager or in my chain (_we only have those to lose, bro_)
 
-### If You're Angry
+If you're angry
+
 It's completely valid. ❤️ You need to:
 1. Take a break
 2. Go for a walk
 3. Do something else
-4. Then come back and we will talk about it
+4. Then come back and we will talk about it, or not, up to you!
 
-> **Btw** I can scream at a way higher volume than you and I have proof. 😉
+> **Btw** I can scream at a way higher volume than you and I have proof.
 
 ---
 
-## 🤚 Touching
+## (no) touching
 
 I really don't like to be touched, unless I explicitly gave consent for it.
 
-**My Preferences**:
-- ❌ Not a hugger on the job, unless we know each other well (I think most people can read the room)
-- ✅ Handshaker
-- ✅ High-fiver
-- ✅ Fist-bumper!
+**my preferences**:
+
+- ❌ Not a hugger on the job, unless we know each other well (I think most people can read the room about this but some can't)
+- ✅ Handshakes
+- ✅ High-fives
+- ✅ Fist-bumpes
 
 ---
 
-## 📋 Context
+## Context
 
 > Context is love, context is life.
 
@@ -137,17 +120,13 @@ I really don't like to be touched, unless I explicitly gave consent for it.
 </tr>
 </table>
 
-### 💡 Tool Recommendations
-- **Microsoft Teams** → I will _highly_ recommend you to switch to Slack instead, way better
-- **Mattermost** → Not bad either but it's still an extra software to install, Slack is standard c'mon
+Slack > Zoom > Google Meet and whatever chat > MatterMost or anything else > Teams
 
 ---
 
-## 🚫 Don't Just Say Hello
+## 🚫 Don't just say "Hello" to me!
 
 > See: [No Hello Manifesto](https://nohello.net/en)
-
-### ✅ Good Examples
 
 <details>
 <summary><b>Example 1: Detailed and Polite</b></summary>
@@ -179,40 +158,36 @@ I really don't like to be touched, unless I explicitly gave consent for it.
 |---------|-------|
 | "Hello Matteo" _and then disappearing until I reply._ | ❌ Waste of time for both of us |
 
-### 🟡 Non-Work Related (I'll take my time to reply)
-
-| Example |
-|---------|
-| "Hey Matteo, just wanted to say hi, long time no chat huh? Did you move in the end?" |
-| "Hello Matteo, have you watched the new episode of [insert TV series here]?" |
-
 ---
 
-## 📅 Calendar Management
+## 📅 Calendar management
 
-> I work with my calendar only. I have events for EVERYTHING (work related and not).
+> I work only with my calendar open. If it's not on my calendar it doesn't exist. I have events for EVERYTHING (work related and not).
 
-### 🟢 You Can Try to Book Me
+You can still try to book me if the even is something like:
+
 - "Work on x"
 - "Read x"
-- Any event with just me in it
+- "Watch x"
+- Basically any event with just me in it is game. It's probably a reminder for me to reserve a slot for something important (but not urgent).
 
-### 🔴 Don't Book Me On
-- **Out of Office** means out of office
-- **Lunch** means lunch
-- **Any meal blocks** - PLEASE do not book me on my meal block unless you like rejection, lol
+Avoid to book me on: 
 
-> **Meals are important to me. Respect the meal blocks!**
+- **Out of Office** means out of office? 😸
+- **Lunch** means... Lunch? 🍕
+- **Any meal blocks** - PLEASE do not book me on my meal block unless you are doing rejection therapy, lol
+
+> **Most of my meals are fresh: I prep, cook (and clean) on the spot. Please, respect the meal blocks! 😮‍💨**
 
 ---
 
-## 💭 Feedback
+## Feedback
 
-### 📥 Receiving Feedback
+### Receiving Feedback
 
 **Positive Feedback**
-- I struggle with receiving it
-- Not used to it and don't really know how to react
+- I struggle a little bit with receiving it
+- Don't really know how to react
 - Working on it!
 
 **Constructive (Negative) Feedback**
@@ -231,26 +206,30 @@ I really don't like to be touched, unless I explicitly gave consent for it.
 </tr>
 </table>
 
-**I Prefer Advice Over Feedback**
+**I prefer advice over feedback**
+
 - More comfortable asking for advice
 - People naturally come up with something actionable when asked for advice
 
-### 📤 Giving Feedback
+### Giving feedback
 
 I think it's easy for me to be honest. I can sometimes avoid telling you something to find the right time and place but if I ever gave you feedback it rarely comes from an impulsive thought.
 
-I constantly elaborate information and my brain hardly stops, so yeah, try to not take it personal and I'll do my best to not hurt your feelings.
+I constantly elaborate information and my brain hardly stops, soooo yeah, you try to not take it personal and I always do my best to not hurt your feelings.
 
 > **Again, please tell me if I do.**
 
-#### Code vs Person
-If your code is being crappy lately I will just tell you "hey, this code is crap" - but I won't ever think or tell that **YOU** are.
+#### Code vs human who wrote (or supervised AI coding agent)
+
+If your code is being crappy lately I will just say "hey, this code is crap" - but I won't ever think or tell that **YOU** are.
 
 Also, you didn't see my code from 2015. Thanks God. 😅
 
 ---
 
-## 🔧 Mistakes
+## Mistakes
+
+Every mistake can be fixed. At least in our job.
 
 I won't blame anyone personally for making mistakes, unless it's myself. I make a lot of them, dang.
 
@@ -262,39 +241,37 @@ I ask you tell me if I do something wrong and in return I will try to learn and 
 
 ---
 
-## 💼 Beliefs & Work Philosophy
+## Beliefs & work philosophy
 
 > The following stuff is not actionable from you, dear colleague, it's just who I am.
 
 ---
 
-### 🔄 Scrum Sucks
+### Scrum Sucks
 
 Yeah, it really does. Why? Read [this](https://blog.mb-consulting.dev/scrum-sucks-9960011fc5cf).
 
 ---
 
-### 📅 Meetings
-
-#### General Meeting Guidelines
+### General meeting guidelines
 
 If you feel the need to involve me in a meeting be sure to:
-- 📋 Send me an agenda
-- 🎯 Set a clear expectation for my contribution
+- Send me an agenda
+- Set a clear expectation for my contribution
 
-Most of the times meetings can be async or a shared doc where we brainstorm, hence I try to avoid meetings unless it's necessary. I highly prefer async communication, it's more efficient and it allows us to focus on getting the actual work done.
+Most of the times meetings can be async through an email or a shared doc where we brainstorm, hence I try to avoid meetings unless it's necessary. I highly prefer async communication, it's more efficient and it allows us to focus on getting the actual work done.
 
-#### Scheduling Preferences
+#### Scheduling preferences
 
 I will really be fond of you in case you will choose to:
-- ⏰ Schedule any kind of meeting **at least 24 hours in advance**
-- 🌍 Schedule according to my time zone
+- Schedule any kind of meeting **at least 24 hours in advance**
+- Schedule according to my time zone
 
 If you need to reschedule, no big deal, just let me know with a quick message but it doesn't have to become the norm or I won't accept any further meeting invite.
 
 ---
 
-### 🔁 Recurring Meetings
+### Recurring Meetings
 
 I find them useful to:
 - Catch up
@@ -308,33 +285,27 @@ If you need to loosen the schedule of recurring meetings I'm 100% with you, just
 
 ---
 
-### 🏢 All-Hands / City Hall
+### All-Hands / City Hall
 
 > *Or whatever they call them these days*
 
-Unless you are announcing IPO: 🚩🚩🚩🚩🚩🚩🚩🚩
+Unless you are announcing IPO: 🚩
 
 If it's a 1-way broadcast with no interaction, it might as well be a video, right?
 
 **I'll be eternally grateful** if you let me consume your video message whenever I have time that day or the day after.
 
+If it's few meetings in a quarter I can take them. But still: not useful to me.
+
 ---
 
-### 👥 1:1 Meetings
+### 1:1 Meetings
 
 Love them regardless of being the manageR or the manageD.
 
 **Ideal frequency**: Once a month or every two weeks works best imho, unless one of us is currently onboarding.
 
----
-
-### 👥👥👥 Big Group Meetings
-
-I will join in time and I'll be super happy to say hi to the team but...
-
-**Nothing personal if I decline.**
-
-#### Typical Reasons for Declining:
+Typical reasons for declining a meeting:
 
 <table>
 <tr>
