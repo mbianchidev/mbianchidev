@@ -30,7 +30,9 @@ For everything else feel free to visit [my YouTube channel](https://www.youtube.
 - **26th Jun** - [Techspire's LinkedIn post after my Platform Engineering talk @ DevOpsDays Amsterdam](https://www.linkedin.com/feed/update/urn:li:activity:7211742999884480513/)
 - **21st Jun** - [Komodor's LinkedIn post after my Platform Engineering talk @ DevOpsDays Amsterdam](https://www.linkedin.com/posts/komodor-k8s_and-its-a-wrap-on-day-1-of-devopsdays-amsterdam-activity-7209587160822251520-l6gx?utm_source=share&utm_medium=member_desktop) - highlight speaker of the day
 - **20th Jan** - [Katharina Buholzer on Bluesky about the golem.de translation of "Scrum Sucks"](https://bsky.app/profile/katharinabuholzer.bsky.social/post/3kjgfpyyweg2k) (in German) - what's stuck with Agile is "well discussed" here
+- **16th Jan** - [Danisch.de about "Scrum Sucks" and its golem.de translation](https://www.danisch.de/blog/2024/01/16/scrum/) (in German) - calls it "a nice rant about Scrum"
 - **16th Jan** - [Sven.Sy on Bluesky about my "Scrum Sucks" blog](https://bsky.app/profile/sven-sy.bsky.social/post/3kj4pkrmpwg2f) - "Comprehensive explainer"
+- **15th Jan** - [Mikrocontroller.net forum thread on meeting hell and Scrum](https://www.mikrocontroller.net/topic/563418#7581456) (in German) - the golem.de translation was shared in the discussion
 - **15th Jan** - [berlindevguy on Bluesky about the golem.de translation](https://bsky.app/profile/berlindevguy.bsky.social/post/3kizlar365p2k) (in German) - "Great article about the problems of Scrum"
 - **15th Jan** - [cknebel79 on Bluesky sharing the golem.de translation](https://bsky.app/profile/cknebel79.bsky.social/post/3kizgx44leu2x) (in German)
 
