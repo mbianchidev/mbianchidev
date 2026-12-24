@@ -25,7 +25,7 @@
 - **Guest Lecturer** - University of Turin, teaching Cloud Native Tech to Computer Science students
 
 ### Entrepreneurship & Impact
-- President's Club FY27 at GitHub - top 1% Solutions Engineers (technical sales) in the company in terms of attainment % and impact.
+- President's Club FY26 at GitHub - top 1% Solutions Engineers (technical sales) in the company in terms of attainment % and impact.
 - **[First Startup](https://www.linkedin.com/company/kubelab/)** - Co-founder of Platform Engineering tool for multi-cloud Kubernetes management (xxxk pre-seed raised, xxxk ARR)
 - **[Healthcare Research Impact](https://www.linkedin.com/pulse/kubelab-netherlands-cancer-institute-partner-around-ai-peter-comstock/?utm_source=rss&utm_campaign=articles_sitemaps&utm_medium=google_news)** - Helped a cancer research center save more lives: Machine Learning on Azure Cloud infrastructure, connected to a mobile gaming app, what a game changer!
 
