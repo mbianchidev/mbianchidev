@@ -81,7 +81,7 @@ The full catalog, with live apps and websites, is on [synctune.it/projects](http
 <details>
 <summary><b>🎵 Music</b></summary>
 
-- 🎛️ **[Studio Duo](https://github.com/mbianchidev/studio-duo)** - A brand new DAW(n) for music production
+- 🎛️ **[Studio Duo](https://github.com/synctune-music/studio-duo)** - A brand new DAW(n) for music production
 - 🎤 **[YT2Karaoke](https://github.com/synctune-music/yt2karaoke)** - The must have for all good parties, convert youtube videos into karaoke experiences (powered by track2stem)
 - ⚒️ **Scream Forge** - A (paid) VST for metal singers, includes a chain with: a compressor, EQ, pitch up/down, exciter, echo/reverb, de-esser and more
 - 🎵 **[Track2Stem](https://github.com/synctune-music/track2stem)** - Separate any track into multiple stems, with the cool kind of AI (Hybrid Spectrogram and Waveform Source Separation)
@@ -90,7 +90,7 @@ The full catalog, with live apps and websites, is on [synctune.it/projects](http
 - 🎧 **[Open Playlist Engine](https://github.com/synctune-music/open-playlist-engine)** - The first implementation on top of the open playlist idea, mainly helping users migrating off Spotify to various targets
 - 🎸 **Devoid of Beauty** - My (latest) band, our debut EP has been published 1st Aug 2026 on Bandcamp (website and Bandcamp links below)
 - 🤘 **[b143ck.music](https://github.com/synctune-music/b143ck.music)** - My metal vocals, performances and extreme vocal coaching
-- 🎤 **[find-concerts.io](https://github.com/mbianchidev/find-concerts-io)** - [WIP] A concert discovery service that doesn't absolutely suck like Songkick or Bandsintown - _probably will be focused on metal and most -core subgenres, sorry Taylor Swift fans but you probably don't need this as much as we do_
+- 🎤 **[find-concerts.io](https://github.com/synctune-music/find-concerts-io)** - [WIP] A concert discovery service that doesn't absolutely suck like Songkick or Bandsintown - _probably will be focused on metal and most -core subgenres, sorry Taylor Swift fans but you probably don't need this as much as we do_
 - 🎶 **[Every Music](https://github.com/synctune-music/every-music)** - [WIP] A music-based social media experiment, giga WIP but an interesting concept I would love to explore (maybe building it leveraging ATProtocol and call it MusicSky?)
 
 </details>
