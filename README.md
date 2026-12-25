@@ -112,7 +112,7 @@ The full catalog, with live apps and websites, is on [synctune.it/projects](http
 <summary><b>🎓 Education / Career</b></summary>
 
 - 🔮 **Go, get a job!** - A tool to track your applications that optimizes resumes for Applicant Tracking Systems and... it does more too
-- 🧑‍💻 **[Engineering Interviews](https://github.com/mbianchidev/engineering-interviews)** - Practice platform for System Design and Engineering interviews
+- 🧑‍💻 **[Engineering Interviews](https://github.com/synctune-edu/engineering-interviews)** - Practice platform for System Design and Engineering interviews
 - 🗺️ **[Platform Engineering Roadmap](https://github.com/mbianchidev/platform-engineering-roadmap)** - An opinionated roadmap to becoming a Platform Engineer
 - ☁️ **[Cloud Native Days](https://github.com/mbianchidev/cloud-native-days)** - Cloud Native Days event resources, it is probably not relevant. Archived.
 - 📜 **[Platform Engineering Manifesto](https://github.com/mbianchidev/platform-engineering-manifesto)** - The Agile Manifesto, but for Platform Engineering, it might still be relevant. Archived.
