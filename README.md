@@ -74,6 +74,7 @@ The full catalog, with live apps and websites, is on [synctune.it/projects](http
 - 🚢 **[Shipwatch](https://github.com/mbianchidev/shipwatch)** - Tiny macOS menu bar app watching releases, CI, issues, PRs and vulnerabilities
 - 💀 **[Kill-switch](https://github.com/mbianchidev/kill-switch)** - A low footprint resource manager and utility for MacOS
 - 💾 **mDrive** - Google Drive but without Google involved (self-hosted)
+- 📺 **yt-tv** - [WIP] YouTube as your own TV: your channels sorted into categories, pick a number and press play. No ads, no Shorts, no Google account needed, on desktop, Android and homelab
 - 🤫 Irref*table proof - just a framework around testing
 
 </details>
